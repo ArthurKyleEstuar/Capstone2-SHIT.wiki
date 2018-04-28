@@ -12,7 +12,8 @@
 ![](https://github.com/ArthurKyleEstuar/Capstone2-SHIT/blob/master/WikiImages/SpriteActions.png)
 3. Double click on the sprite file then set the material to MaskedLitSpriteMaterial. If it cannot be found, set view option to show Engine and Plugin Content.
 ![](https://github.com/ArthurKyleEstuar/Capstone2-SHIT/blob/master/WikiImages/spritelighting.png)
-4. Now drag the sprite into the world. Set its x-rotation from within the details panel of the selected sprite to -90 ![](https://github.com/ArthurKyleEstuar/Capstone2-SHIT/blob/master/WikiImages/maplayout.png)
+4. Now drag the sprite into the world. Set its x-rotation from within the details panel of the selected sprite to -90. 
+![](https://github.com/ArthurKyleEstuar/Capstone2-SHIT/blob/master/WikiImages/maplayout.png)
 
 ## Character Sprites
 1. Place raw file inside a folder within Place raw file inside a folder within "Content/2DSideScroller/Sprites/PlayerSprites" or "Content/2DSideScroller/Sprites/EnemySprites". 
