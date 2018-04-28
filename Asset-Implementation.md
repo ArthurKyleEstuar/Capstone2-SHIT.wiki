@@ -7,7 +7,7 @@
 
 ## Maps
 1. Place raw file inside a folder within "Content/2DSideScroller/Sprites/Maps". All the tavern stuff go in the tavern folder and so on. If the folder doesnt exist, make one.
-
+![](https://github.com/ArthurKyleEstuar/Capstone2-SHIT/blob/master/WikiImages/SpriteFolder.png)
 2. Right click on the imported texture file and either create sprite or extract sprites (only if it is a spritesheet). Unreal will generate the files for you.
 
 3. Double click on the sprite file then set the material to MaskedLitSpriteMaterial. If it cannot be found, set view option to show Engine and Plugin Content.
