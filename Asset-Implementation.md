@@ -7,11 +7,11 @@
 
 ## Maps
 1. Place raw file inside a folder within "Content/2DSideScroller/Sprites/Maps". All the tavern stuff go in the tavern folder and so on. If the folder doesnt exist, make one.
-![](https://drive.google.com/file/d/1taKOuwYbAoVdF70hMot4JwHylTh0Baab/view?usp=sharing)
+![](https://imgur.com/RHCpjtj)
 2. Right click on the imported texture file and either create sprite or extract sprites (only if it is a spritesheet). Unreal will generate the files for you.
-![](https://drive.google.com/file/d/158A67tXmgTUmuRtDzBe9wIn4EXJauerF/view?usp=sharing)
+![](https://imgur.com/MK6Fawj)
 3. Double click on the sprite file then set the material to MaskedLitSpriteMaterial. If it cannot be found, set view option to show Engine and Plugin Content.
-![](https://drive.google.com/file/d/1TrUSSh5cW8v_FWi1woUMT7997FlXWRSt/view?usp=sharing)
+![](https://imgur.com/zAPP3Hv)
 4. Now drag the sprite into the world. Set its x-rotation from within the details panel of the selected sprite to -90 (The red rotation option)
-![](https://drive.google.com/file/d/1cUHU8-qOhrHv0xX0xLCHHSO0xcEqJY1f/view?usp=sharing)
+![](https://imgur.com/fN9PGn9)
 
