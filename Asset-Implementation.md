@@ -12,6 +12,6 @@
 ![](https://drive.google.com/file/d/158A67tXmgTUmuRtDzBe9wIn4EXJauerF/view?usp=sharing)
 3. Double click on the sprite file then set the material to MaskedLitSpriteMaterial. If it cannot be found, set view option to show Engine and Plugin Content.
 ![](https://drive.google.com/file/d/1TrUSSh5cW8v_FWi1woUMT7997FlXWRSt/view?usp=sharing)
-4.Now drag the sprite into the world. Set its x-rotation from within the details panel of the selected sprite to -90 (The red rotation option)
+4. Now drag the sprite into the world. Set its x-rotation from within the details panel of the selected sprite to -90 (The red rotation option)
 ![](https://drive.google.com/file/d/1cUHU8-qOhrHv0xX0xLCHHSO0xcEqJY1f/view?usp=sharing)
 
